@@ -5,6 +5,7 @@ type: software
 authors:
   - family-names: Gharahi
     given-names: Masoud
+    orcid: "https://orcid.org/0000-0002-7515-6179"
 repository-code: "https://github.com/mathoud/Polytope-GME"
 license: MIT
 version: 1.0.0
