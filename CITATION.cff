@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this software, please cite the associated paper."
+message: "If you use this software, please cite the software and the associated paper."
 title: "Polytope Measure of Genuine Multipartite Entanglement"
 type: software
 authors:
@@ -7,3 +7,6 @@ authors:
     given-names: Masoud
 repository-code: "https://github.com/mathoud/Polytope-GME"
 license: MIT
+version: 1.0.0
+date-released: 2026-12-01
+doi: 10.5281/zenodo.24725831
