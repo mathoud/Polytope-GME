@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated paper."
+title: "Polytope Measure of Genuine Multipartite Entanglement"
+type: software
+authors:
+  - family-names: Gharahi
+    given-names: Masoud
+repository-code: "https://github.com/mathoud/Polytope-GME"
+license: MIT
