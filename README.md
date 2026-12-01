@@ -1,5 +1,7 @@
 # Polytope Measure of Genuine Multipartite Entanglement — code
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24725831.svg)](https://doi.org/10.5281/zenodo.24725831)
+
 `reproduce_numerics.py` is the code for M. Gharahi, *Polytope Measure of Genuine Multipartite Entanglement* (2026). This one script reproduces every numerical value, table and data figure in the paper.
 
 ## Requirements
